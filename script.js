@@ -6,48 +6,42 @@ const PRODUCTS = [
     name: "Born in Roma Intense",
     size: "Eau de Parfum · 100 ml",
     price: "3500 DA",
-    color: "#8B1A4A",
-    img: "https://placehold.co/400x400/1a1a1d/c8a24b?text=Valentino&font=playfair-display"
+    img: "https://images.unsplash.com/photo-1541643600914-78b084683601?w=600&q=80"
   },
   {
     brand: "Kayali",
     name: "Khamrah | 82",
     size: "Eau de Parfum · 100 ml",
     price: "3400 DA",
-    color: "#4A2C1A",
-    img: "https://placehold.co/400x400/1a1a1d/c8a24b?text=Kayali&font=playfair-display"
+    img: "https://images.unsplash.com/photo-1594035910387-fea081ae7aec?w=600&q=80"
   },
   {
     brand: "Kayali",
     name: "Yum Pistachio Gelato | 33",
     size: "Eau de Parfum · 100 ml",
     price: "3200 DA",
-    color: "#7BA05B",
-    img: "https://placehold.co/400x400/1a1a1d/c8a24b?text=Kayali+33&font=playfair-display"
+    img: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600&q=80"
   },
   {
     brand: "Louis Vuitton",
     name: "Imagination",
     size: "Eau de Parfum · 100 ml",
     price: "🔥 Prix",
-    color: "#1A3A5C",
-    img: "https://placehold.co/400x400/1a1a1d/c8a24b?text=LV+Imagination&font=playfair-display"
+    img: "https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=600&q=80"
   },
   {
     brand: "Prada",
     name: "Paradoxe",
     size: "Eau de Parfum · 90 ml",
     price: "🔥 Prix",
-    color: "#C4785A",
-    img: "https://placehold.co/400x400/1a1a1d/c8a24b?text=Prada&font=playfair-display"
+    img: "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=600&q=80"
   },
   {
     brand: "Jean Paul Gaultier",
     name: "La Belle",
     size: "Eau de Parfum · 100 ml",
     price: "🔥 Prix",
-    color: "#2D5A3D",
-    img: "https://placehold.co/400x400/1a1a1d/c8a24b?text=JPG+La+Belle&font=playfair-display"
+    img: "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600&q=80"
   }
 ];
 
@@ -57,7 +51,7 @@ PRODUCTS.forEach(p => {
   const card = document.createElement("div");
   card.className = "product-card";
   card.innerHTML = `
-    <img src="${p.img}" alt="${p.brand} ${p.name}" class="product-image" loading="lazy">
+    <img src="${p.img}" alt="${p.brand} ${p.name}" class="product-image" loading="lazy" onerror="this.src='https://placehold.co/400x400/1a1a1d/c8a24b?text=${encodeURIComponent(p.brand)}'">
     <div class="product-info">
       <div class="product-brand">${p.brand}</div>
       <h3 class="product-name">${p.name}</h3>
@@ -72,7 +66,7 @@ PRODUCTS.forEach(p => {
 });
 
 function order(brand, name, price) {
-  const msg = `Bonjour LAMSA DZ 👋\nJe souhaite commander:\n• ${brand} - ${p.name}\n• Prix: ${price}\n\nMerci!`;
+  const msg = `Bonjour LAMSA DZ 👋\nJe souhaite commander:\n• ${brand} - ${name}\n• Prix: ${price}\n\nMerci!`;
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank');
 }
 
