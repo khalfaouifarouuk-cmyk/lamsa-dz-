@@ -6,42 +6,42 @@ const PRODUCTS = [
     name: "Born in Roma Intense",
     size: "Eau de Parfum · 100 ml",
     price: "3500 DA",
-    img: "https://images.unsplash.com/photo-1541643600914-78b084683601?w=600&q=80"
+    img: "https://fimgs.net/mdimg/perfume/375x500.65568.jpg"
   },
   {
     brand: "Kayali",
     name: "Khamrah | 82",
     size: "Eau de Parfum · 100 ml",
     price: "3400 DA",
-    img: "https://images.unsplash.com/photo-1594035910387-fea081ae7aec?w=600&q=80"
+    img: "https://fimgs.net/mdimg/perfume/375x500.74893.jpg"
   },
   {
     brand: "Kayali",
     name: "Yum Pistachio Gelato | 33",
     size: "Eau de Parfum · 100 ml",
     price: "3200 DA",
-    img: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600&q=80"
+    img: "https://fimgs.net/mdimg/perfume/375x500.84077.jpg"
   },
   {
     brand: "Louis Vuitton",
     name: "Imagination",
     size: "Eau de Parfum · 100 ml",
     price: "🔥 Prix",
-    img: "https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=600&q=80"
+    img: "https://fimgs.net/mdimg/perfume/375x500.48692.jpg"
   },
   {
     brand: "Prada",
     name: "Paradoxe",
     size: "Eau de Parfum · 90 ml",
     price: "🔥 Prix",
-    img: "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=600&q=80"
+    img: "https://fimgs.net/mdimg/perfume/375x500.73785.jpg"
   },
   {
     brand: "Jean Paul Gaultier",
     name: "La Belle",
     size: "Eau de Parfum · 100 ml",
     price: "🔥 Prix",
-    img: "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600&q=80"
+    img: "https://fimgs.net/mdimg/perfume/375x500.58547.jpg"
   }
 ];
 
